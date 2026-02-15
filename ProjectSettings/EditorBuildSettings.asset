@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenuScreen.unity
+    guid: bd8dcdf50ddd89a459f04759d39d31c7
+  - enabled: 1
+    path: Assets/Scenes/Folder selection.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Inside Folder.unity
+    guid: eb9c1cbbe47c99b4f86c8a979c5ddaa0
+  - enabled: 1
+    path: Assets/Scenes/Autoimmune Treatment.unity
+    guid: d4182c0f153ce624591153247d1ec3e0
+  - enabled: 1
+    path: Assets/Scenes/Biopsy.unity
+    guid: 5a67c9ec125478f408ce0a7bc0089826
+  - enabled: 1
+    path: Assets/Scenes/Blood Test.unity
+    guid: 1299e5a98451ef24a8a8f7afd6a7d376
+  - enabled: 1
+    path: Assets/Scenes/Contrast Agent Scan.unity
+    guid: e3e560daa3844f842b31af3eb788e26e
+  - enabled: 1
+    path: Assets/Scenes/CT - Scan.unity
+    guid: def802447dfb6874aaa046f6c512f8d6
+  - enabled: 1
+    path: Assets/Scenes/Emergency Stabilization.unity
+    guid: b39191ea323fd6e4f9b001b98087f954
+  - enabled: 1
+    path: Assets/Scenes/Infection Treatment.unity
+    guid: c1626aa5bef1af441bb3dbca2cb91742
+  - enabled: 1
+    path: Assets/Scenes/MRI.unity
+    guid: 93b8eeffe991b3b4ca4bf1e62af01377
+  - enabled: 1
+    path: Assets/Scenes/Search The Home.unity
+    guid: e39c9d165b91e9e45b7da726589dbb8f
+  - enabled: 1
+    path: Assets/Scenes/Toxicology.unity
+    guid: 21964b4e7ac4984498f7a056ad927905
+  - enabled: 1
+    path: Assets/Scenes/X - Ray.unity
+    guid: dfe0811074b66d048bd65170b948341d
+  - enabled: 1
+    path: Assets/Scenes/Lumbar Puncture.unity
+    guid: 27c49179b2d30f64b8d5b038b92fb495
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0
